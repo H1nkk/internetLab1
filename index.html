@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="script.js"></script>
+</head>
+<body style="background-color: darkgrey;">
+    <div id="interface-wrapper" style="width: 500px; height: 700px; margin: auto;">
+        <div id="interface-container" style="width: fit-content; height: fit-content; margin: auto;">
+            <div id="input-container">
+                <label>List item number: </label>
+                <br>
+                <input type="text" id="li-number" placeholder="e.g. 4.3./4.3">
+                <br><br>
+                <label>List item text: </label>
+                <br>
+                <input type="text" id="li-text">
+            <br><br>
+            </div>
+            
+            <div id="buttons-container" style="text-align: center;">
+                <button id="same-level-button" >
+                    Insert item at the same level
+                </button>
+                <br><br>
+
+                <button id="next-level-button">
+                    Insert item at the next level
+                </button>
+            </div>
+            <div id="list-container">
+                <ol id="master-ol">
+                    <li id = "1.">
+                        Starting item
+                        <ol>
+                        </ol>
+                    </li>
+                    
+                </ol>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
